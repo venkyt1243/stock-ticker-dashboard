@@ -1,0 +1,182 @@
+[
+  {
+    "symbol": "AAPL",
+    "company_name": "Apple Inc.",
+    "sector": "Technology",
+    "industry": "Consumer Electronics",
+    "exchange": "NASDAQ",
+    "country": "US",
+    "currency": "USD"
+  },
+  {
+    "symbol": "MSFT",
+    "company_name": "Microsoft Corporation",
+    "sector": "Technology",
+    "industry": "Software - Infrastructure",
+    "exchange": "NASDAQ",
+    "country": "US",
+    "currency": "USD"
+  },
+  {
+    "symbol": "NVDA",
+    "company_name": "NVIDIA Corporation",
+    "sector": "Technology",
+    "industry": "Semiconductors",
+    "exchange": "NASDAQ",
+    "country": "US",
+    "currency": "USD"
+  },
+  {
+    "symbol": "AVGO",
+    "company_name": "Broadcom Inc.",
+    "sector": "Technology",
+    "industry": "Semiconductors",
+    "exchange": "NASDAQ",
+    "country": "US",
+    "currency": "USD"
+  },
+  {
+    "symbol": "CRM",
+    "company_name": "Salesforce, Inc.",
+    "sector": "Technology",
+    "industry": "Software - Application",
+    "exchange": "NYSE",
+    "country": "US",
+    "currency": "USD"
+  },
+  {
+    "symbol": "GOOGL",
+    "company_name": "Alphabet Inc.",
+    "sector": "Communication Services",
+    "industry": "Internet Content & Information",
+    "exchange": "NASDAQ",
+    "country": "US",
+    "currency": "USD"
+  },
+  {
+    "symbol": "META",
+    "company_name": "Meta Platforms, Inc.",
+    "sector": "Communication Services",
+    "industry": "Internet Content & Information",
+    "exchange": "NASDAQ",
+    "country": "US",
+    "currency": "USD"
+  },
+  {
+    "symbol": "NFLX",
+    "company_name": "Netflix, Inc.",
+    "sector": "Communication Services",
+    "industry": "Entertainment",
+    "exchange": "NASDAQ",
+    "country": "US",
+    "currency": "USD"
+  },
+  {
+    "symbol": "AMZN",
+    "company_name": "Amazon.com, Inc.",
+    "sector": "Consumer Discretionary",
+    "industry": "Internet Retail",
+    "exchange": "NASDAQ",
+    "country": "US",
+    "currency": "USD"
+  },
+  {
+    "symbol": "TSLA",
+    "company_name": "Tesla, Inc.",
+    "sector": "Consumer Discretionary",
+    "industry": "Auto Manufacturers",
+    "exchange": "NASDAQ",
+    "country": "US",
+    "currency": "USD"
+  },
+  {
+    "symbol": "HD",
+    "company_name": "The Home Depot, Inc.",
+    "sector": "Consumer Discretionary",
+    "industry": "Home Improvement Retail",
+    "exchange": "NYSE",
+    "country": "US",
+    "currency": "USD"
+  },
+  {
+    "symbol": "JPM",
+    "company_name": "JPMorgan Chase & Co.",
+    "sector": "Financials",
+    "industry": "Banks - Diversified",
+    "exchange": "NYSE",
+    "country": "US",
+    "currency": "USD"
+  },
+  {
+    "symbol": "V",
+    "company_name": "Visa Inc.",
+    "sector": "Financials",
+    "industry": "Credit Services",
+    "exchange": "NYSE",
+    "country": "US",
+    "currency": "USD"
+  },
+  {
+    "symbol": "GS",
+    "company_name": "The Goldman Sachs Group, Inc.",
+    "sector": "Financials",
+    "industry": "Capital Markets",
+    "exchange": "NYSE",
+    "country": "US",
+    "currency": "USD"
+  },
+  {
+    "symbol": "UNH",
+    "company_name": "UnitedHealth Group Incorporated",
+    "sector": "Healthcare",
+    "industry": "Healthcare Plans",
+    "exchange": "NYSE",
+    "country": "US",
+    "currency": "USD"
+  },
+  {
+    "symbol": "JNJ",
+    "company_name": "Johnson & Johnson",
+    "sector": "Healthcare",
+    "industry": "Drug Manufacturers - General",
+    "exchange": "NYSE",
+    "country": "US",
+    "currency": "USD"
+  },
+  {
+    "symbol": "LLY",
+    "company_name": "Eli Lilly and Company",
+    "sector": "Healthcare",
+    "industry": "Drug Manufacturers - General",
+    "exchange": "NYSE",
+    "country": "US",
+    "currency": "USD"
+  },
+  {
+    "symbol": "PG",
+    "company_name": "The Procter & Gamble Company",
+    "sector": "Consumer Staples",
+    "industry": "Household & Personal Products",
+    "exchange": "NYSE",
+    "country": "US",
+    "currency": "USD"
+  },
+  {
+    "symbol": "COST",
+    "company_name": "Costco Wholesale Corporation",
+    "sector": "Consumer Staples",
+    "industry": "Discount Stores",
+    "exchange": "NASDAQ",
+    "country": "US",
+    "currency": "USD"
+  },
+  {
+    "symbol": "XOM",
+    "company_name": "Exxon Mobil Corporation",
+    "sector": "Energy",
+    "industry": "Oil & Gas Integrated",
+    "exchange": "NYSE",
+    "country": "US",
+    "currency": "USD"
+  }
+]

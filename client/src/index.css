@@ -1,0 +1,142 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    background: #0f172a;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    min-width: 320px;
+    background: #0f172a;
+    font-family: Aptos, "Segoe UI", Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+    letter-spacing: -0.005em;
+  }
+
+  h1,
+  h2,
+  h3,
+  button,
+  select,
+  input {
+    font-family: Aptos, "Segoe UI", Inter, ui-sans-serif, system-ui, sans-serif;
+  }
+
+  h1,
+  h2,
+  h3 {
+    letter-spacing: -0.02em;
+  }
+
+  button,
+  input,
+  select {
+    font: inherit;
+  }
+
+  ::selection {
+    background: #bae6fd;
+    color: #0f172a;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1, "lnum" 1;
+}
+
+.dashboard-shell {
+  background:
+    radial-gradient(circle at 50% -10%, rgba(14, 165, 233, 0.08), transparent 34rem),
+    #0f172a;
+}
+
+.surface-panel {
+  border: 1px solid #e2e8f0;
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+.dashboard-shell .rounded-xl {
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.dashboard-shell .rounded-xl:hover {
+  border-color: #475569;
+  box-shadow: 0 8px 24px rgba(2, 6, 23, 0.16);
+}
+
+.dashboard-shell button:focus-visible,
+.dashboard-shell input:focus-visible,
+.dashboard-shell select:focus-visible {
+  outline: 2px solid #38bdf8;
+  outline-offset: 2px;
+}
+
+/* Light, restrained surfaces for a professional financial dashboard. */
+.dashboard-shell .bg-slate-900\/80,
+.dashboard-shell .bg-slate-900\/70 {
+  background-color: rgba(30, 41, 59, 0.96) !important;
+}
+
+.dashboard-shell .bg-slate-950\/70,
+.dashboard-shell .bg-slate-950\/40,
+.dashboard-shell .bg-slate-950\/90 {
+  background-color: rgba(15, 23, 42, 0.88) !important;
+}
+
+.dashboard-shell .bg-slate-950 {
+  background-color: #0f172a !important;
+}
+
+.dashboard-shell .bg-slate-900 {
+  background-color: #1e293b !important;
+}
+
+.dashboard-shell .bg-slate-800,
+.dashboard-shell .bg-slate-800\/80,
+.dashboard-shell .bg-slate-800\/50 {
+  background-color: #334155 !important;
+}
+
+.dashboard-shell .border-slate-800,
+.dashboard-shell .border-slate-800\/80,
+.dashboard-shell .border-slate-800\/70 {
+  border-color: #334155 !important;
+}
+
+.dashboard-shell .border-slate-700 {
+  border-color: #475569 !important;
+}
+
+.dashboard-shell .border-slate-600 {
+  border-color: #94a3b8;
+}
+
+.dashboard-shell .text-slate-50,
+.dashboard-shell .text-slate-100 {
+  color: #f8fafc !important;
+}
+
+.dashboard-shell .text-slate-200,
+.dashboard-shell .text-slate-300 {
+  color: #cbd5e1 !important;
+}
+
+.dashboard-shell .text-slate-400,
+.dashboard-shell .text-slate-500 {
+  color: #94a3b8 !important;
+}
+
+.dashboard-shell .hover\:bg-slate-800:hover {
+  background-color: #334155;
+}
+
+.dashboard-shell .hover\:bg-slate-700:hover {
+  background-color: #475569;
+}

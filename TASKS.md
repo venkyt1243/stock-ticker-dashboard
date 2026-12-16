@@ -13,30 +13,33 @@
 
 ## 2. Database
 
-- [ ] Write the Supabase schema, constraints, indexes, views, and access policies.
-- [ ] Apply the SQL in Supabase and verify database access.
+- [x] Define the ticker metadata table and its unique listing constraint.
+- [x] Define the daily price table and verify its listing link, unique trading dates, and change calculations locally.
+- [x] Define the ingestion log table and verify run outcomes and record counts locally.
+- [x] Complete the database indexes, views, and access policies.
+- [x] Apply the SQL in Supabase and verify database access.
 
 ## 3. Market data provider
 
-- [ ] Verify free quotas, daily history, API key requirements, and display rights.
-- [ ] Test a real historical price request and configure the 20 target tickers.
+- [x] Verify free quotas, daily history, API key requirements, and display rights.
+- [x] Test a real historical price request and configure the 20 target tickers.
 
 ## 4. Data ingestion
 
-- [ ] Implement extraction, validation, daily change calculations, and loading.
-- [ ] Verify repeat runs, corrections, retries, and ingestion logs.
+- [x] Implement extraction, validation, daily change calculations, and loading.
+- [x] Verify repeat runs, corrections, retries, and ingestion logs.
 
 ## 5. Express API
 
-- [ ] Build the read endpoints with validation, filtering, sorting, and pagination.
+- [x] Build the read endpoints with validation, filtering, sorting, and pagination.
 
 ## 6. React dashboard
 
-- [ ] Build the dashboard layout, filters, charts, stock table, details, and CSV export.
+- [x] Build the dashboard layout, filters, charts, stock table, details, and CSV export.
 
 ## 7. Frontend and backend integration
 
-- [ ] Connect the dashboard to Express and verify it displays ingested prices.
+- [x] Connect the dashboard to Express and verify it displays ingested prices.
 
 ## 8. Automated refresh
 

@@ -1,0 +1,23 @@
+### Health and database status
+GET http://localhost:5000/api/health
+Accept: application/json
+
+### Latest stocks
+GET http://localhost:5000/api/stocks/latest?page=1&limit=20&sortBy=percentage_change&sortOrder=desc
+Accept: application/json
+
+### Filtered latest stocks
+GET http://localhost:5000/api/stocks/latest?sector=Technology&search=Apple
+Accept: application/json
+
+### Market summary
+GET http://localhost:5000/api/stocks/summary
+Accept: application/json
+
+### AAPL history
+GET http://localhost:5000/api/stocks/AAPL/history?startDate=2026-01-01&endDate=2026-03-31&sortOrder=asc&limit=90
+Accept: application/json
+
+### Ticker metadata
+GET http://localhost:5000/api/tickers?page=1&limit=20&sortBy=symbol&sortOrder=asc
+Accept: application/json

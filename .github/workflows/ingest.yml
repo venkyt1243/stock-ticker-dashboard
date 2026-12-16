@@ -1,0 +1,53 @@
+name: Ingest market data
+
+on:
+  schedule:
+    # Run after the US market day has normally settled.
+    - cron: '30 22 * * 1-5'
+  workflow_dispatch:
+    inputs:
+      days:
+        description: 'Calendar days of history to fetch'
+        required: false
+        default: '7'
+      symbols:
+        description: 'Optional comma-separated symbols (blank means all configured tickers)'
+        required: false
+        default: ''
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    env:
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
+      SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+      TIINGO_API_KEY: ${{ secrets.TIINGO_API_KEY }}
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: pipeline/requirements.txt
+
+      - name: Install pipeline dependencies
+        run: python -m pip install -r pipeline/requirements.txt
+
+      - name: Run pipeline unit tests
+        run: python -m unittest discover -s pipeline/tests -p "test_*.py"
+
+      - name: Run ingestion
+        env:
+          INPUT_DAYS: ${{ inputs.days || '7' }}
+          INPUT_SYMBOLS: ${{ inputs.symbols || '' }}
+        run: >-
+          python -m pipeline.ingest
+          --days "${INPUT_DAYS}"
+          $([ -z "${INPUT_SYMBOLS}" ] || printf '%s' "--symbols ${INPUT_SYMBOLS}")
