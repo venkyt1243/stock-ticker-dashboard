@@ -113,7 +113,7 @@ export function PriceHistoryChart({
         </div>
       </div>
 
-      <div className="mt-5 h-72 w-full">
+      <div className="mt-5 h-64 w-full sm:h-72">
         {loading ? (
           <div className="flex h-full items-center justify-center text-sm text-slate-400">
             Loading price history...

@@ -7,14 +7,14 @@ import {
 } from '../utils/formatters.js';
 
 const COLUMNS = [
-  { key: 'symbol', label: 'Symbol', align: 'left' },
-  { key: 'company_name', label: 'Company', align: 'left' },
-  { key: 'sector', label: 'Sector', align: 'left' },
+  { key: 'symbol', label: 'Symbol', align: 'left', mobile: true },
+  { key: 'company_name', label: 'Company', align: 'left', mobile: false },
+  { key: 'sector', label: 'Sector', align: 'left', mobile: false },
   { key: 'close_price', label: 'Close', align: 'right' },
   { key: 'price_change', label: 'Change', align: 'right' },
   { key: 'percentage_change', label: '% Change', align: 'right' },
-  { key: 'volume', label: 'Volume', align: 'right' },
-  { key: 'trading_date', label: 'Date', align: 'right' },
+  { key: 'volume', label: 'Volume', align: 'right', mobile: false },
+  { key: 'trading_date', label: 'Date', align: 'right', mobile: false },
 ];
 
 function SortIcon({ column, sortBy, sortOrder }) {
@@ -51,7 +51,7 @@ export function StockTable({
                 <th
                   key={col.key}
                   scope="col"
-                  className={`px-4 py-3 ${col.align === 'right' ? 'text-right' : 'text-left'}`}
+                  className={`${col.mobile === false ? 'hidden sm:table-cell' : ''} px-3 py-3 sm:px-4 ${col.align === 'right' ? 'text-right' : 'text-left'}`}
                 >
                   <button
                     type="button"
@@ -100,7 +100,7 @@ export function StockTable({
                         : 'hover:bg-slate-800/50'
                     }`}
                   >
-                    <td className="whitespace-nowrap px-4 py-3 font-semibold text-slate-100">
+                    <td className="whitespace-nowrap px-3 py-3 font-semibold text-slate-100 sm:px-4">
                       <div className="flex items-center gap-2">
                         <span>{row.symbol}</span>
                         <span className="rounded bg-slate-800 px-1.5 py-0.5 text-[10px] font-medium text-slate-400">
@@ -108,19 +108,19 @@ export function StockTable({
                         </span>
                       </div>
                     </td>
-                    <td className="max-w-[220px] truncate px-4 py-3 text-slate-300">
+                    <td className="hidden max-w-[220px] truncate px-4 py-3 text-slate-300 sm:table-cell">
                       {row.company_name}
                     </td>
-                    <td className="whitespace-nowrap px-4 py-3 text-xs text-slate-400">
+                    <td className="hidden whitespace-nowrap px-4 py-3 text-xs text-slate-400 sm:table-cell">
                       {row.sector}
                     </td>
-                    <td className="whitespace-nowrap px-4 py-3 text-right font-medium text-slate-100 tabular-nums">
+                    <td className="whitespace-nowrap px-3 py-3 text-right font-medium text-slate-100 tabular-nums sm:px-4">
                       {formatCurrency(row.close_price, row.currency)}
                     </td>
-                    <td className={`whitespace-nowrap px-4 py-3 text-right tabular-nums ${moveClass}`}>
+                    <td className={`whitespace-nowrap px-3 py-3 text-right tabular-nums sm:px-4 ${moveClass}`}>
                       {formatSignedCurrency(change, row.currency)}
                     </td>
-                    <td className="whitespace-nowrap px-4 py-3 text-right tabular-nums">
+                    <td className="whitespace-nowrap px-3 py-3 text-right tabular-nums sm:px-4">
                       <span
                         className={`inline-flex rounded-md px-2 py-0.5 text-xs font-medium ${
                           pct > 0
@@ -133,10 +133,10 @@ export function StockTable({
                         {formatPercentage(pct)}
                       </span>
                     </td>
-                    <td className="whitespace-nowrap px-4 py-3 text-right text-slate-300 tabular-nums">
+                    <td className="hidden whitespace-nowrap px-4 py-3 text-right text-slate-300 tabular-nums sm:table-cell">
                       {formatCompactNumber(row.volume)}
                     </td>
-                    <td className="whitespace-nowrap px-4 py-3 text-right text-xs text-slate-400 tabular-nums">
+                    <td className="hidden whitespace-nowrap px-4 py-3 text-right text-xs text-slate-400 tabular-nums sm:table-cell">
                       {row.trading_date}
                     </td>
                   </tr>

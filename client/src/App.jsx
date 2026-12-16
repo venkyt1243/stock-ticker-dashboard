@@ -207,7 +207,7 @@ export default function App() {
   return (
     <div className="dashboard-shell min-h-screen text-slate-100">
       <header className="sticky top-0 z-20 border-b border-slate-800/80 bg-slate-950/90 backdrop-blur">
-        <div className="mx-auto flex max-w-7xl flex-col gap-4 px-4 py-4 sm:flex-row sm:items-center sm:justify-between sm:px-6">
+        <div className="mx-auto flex max-w-7xl flex-col gap-3 px-3 py-3 sm:flex-row sm:items-center sm:justify-between sm:px-6 sm:py-4">
           <div className="flex items-center gap-3">
             <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-sky-500/15 text-sky-400 ring-1 ring-sky-500/30">
               <TrendingUp className="h-5 w-5" />
@@ -222,7 +222,7 @@ export default function App() {
             </div>
           </div>
 
-          <div className="flex flex-wrap items-center gap-2.5 text-xs">
+          <div className="flex w-full flex-wrap items-center gap-2 text-xs sm:w-auto sm:gap-2.5">
             <button
               type="button"
               onClick={handleRefresh}
@@ -230,7 +230,7 @@ export default function App() {
               className="inline-flex items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-900 px-3 py-1.5 font-medium text-slate-200 transition hover:bg-slate-800 disabled:cursor-wait disabled:opacity-60"
             >
               <RefreshCw className={`h-3.5 w-3.5 ${refreshing ? 'animate-spin' : ''}`} />
-              {refreshing ? 'Refreshing...' : 'Refresh'}
+              <span className="hidden sm:inline">{refreshing ? 'Refreshing...' : 'Refresh'}</span>
             </button>
 
             <button
@@ -240,7 +240,7 @@ export default function App() {
               className="inline-flex items-center gap-1.5 rounded-lg bg-sky-500 px-3 py-1.5 font-semibold text-slate-950 transition hover:bg-sky-400 disabled:opacity-50"
             >
               <Download className="h-3.5 w-3.5" />
-              {exportingCsv ? 'Exporting...' : 'Export CSV'}
+              <span className="hidden sm:inline">{exportingCsv ? 'Exporting...' : 'Export CSV'}</span>
             </button>
           </div>
         </div>
