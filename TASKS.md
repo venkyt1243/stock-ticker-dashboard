@@ -52,5 +52,5 @@
 
 ## 10. Documentation and deployment
 
-- [ ] Document local setup, credentials, ingestion, and deployment in the README.
-- [ ] Connect GitHub and Vercel, deploy the application, and verify the hosted dashboard.
+- [x] Document local setup, credentials, ingestion, and deployment in the README.
+- [x] Connect GitHub and Vercel, deploy the application, and verify the hosted dashboard.
