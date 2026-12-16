@@ -47,8 +47,8 @@
 
 ## 9. Testing
 
-- [ ] Run transformation, database, API, and dashboard checks.
-- [ ] Verify the production build and provide an API request collection.
+- [x] Run transformation, database, API, and dashboard checks.
+- [x] Verify the production build and provide an API request collection.
 
 ## 10. Documentation and deployment
 
