@@ -43,7 +43,7 @@
 
 ## 8. Automated refresh
 
-- [ ] Configure and verify scheduled and manual ingestion through GitHub Actions.
+- [x] Configure and verify scheduled and manual ingestion through GitHub Actions.
 
 ## 9. Testing
 
