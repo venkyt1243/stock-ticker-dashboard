@@ -192,10 +192,10 @@ export async function getMarketSummary() {
       close_price: Number(row.close_price),
     }));
 
-  const topGainers = [...ranked]
+  const topGainers = ranked.filter((row) => row.percentage_change > 0)
     .sort((a, b) => b.percentage_change - a.percentage_change)
     .slice(0, 5);
-  const topLosers = [...ranked]
+  const topLosers = ranked.filter((row) => row.percentage_change < 0)
     .sort((a, b) => a.percentage_change - b.percentage_change)
     .slice(0, 5);
 
