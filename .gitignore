@@ -1,0 +1,14 @@
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Installed dependencies and build output
+node_modules/
+dist/
+build/
+
+# Logs and local Vercel settings
+logs/
+*.log
+.vercel/
